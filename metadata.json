@@ -1,0 +1,7 @@
+{
+  "name": "Student Project Git Tracker",
+  "description": "Track student projects via Git commits, manage teams and milestones, evaluate code changes using local LLM, and import data from Excel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
